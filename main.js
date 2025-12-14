@@ -1,5 +1,3 @@
-
-// DataManager class must be defined before usage
 class DataManager {
 	constructor(apiUrl, maxRetries = 3) {
 		this.apiUrl = apiUrl;
@@ -51,7 +49,6 @@ class DataManager {
 	}
 }
 
-// Debounce utility for search/filter
 function debounce(fn, delay) {
 	let timeoutId;
 	return function (...args) {
@@ -60,7 +57,6 @@ function debounce(fn, delay) {
 	};
 }
 
-// --- UI Integration ---
 const manager = new DataManager('https://jsonplaceholder.typicode.com/');
 const postsDiv = document.getElementById('posts');
 const searchInput = document.getElementById('searchInput');
@@ -191,6 +187,4 @@ cancelBtn.addEventListener('click', () => {
 		currentAbortController.abort();
 	}
 });
-
-// Initial load
 fetchAllPosts();
