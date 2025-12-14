@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DataManager Demo (JSONPlaceholder Posts)</h1>
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search by title...">
+            <select id="sortSelect">
+                <option value="default">Sort by...</option>
+                <option value="title">Title (A-Z)</option>
+                <option value="titleDesc">Title (Z-A)</option>
+                <option value="id">ID (asc)</option>
+                <option value="idDesc">ID (desc)</option>
+            </select>
+            <button id="cancelBtn">Cancel Request</button>
+        </div>
+        <div id="posts"></div>
+        <div class="pagination">
+            <button id="prevPage">Previous</button>
+            <span id="pageInfo"></span>
+            <button id="nextPage">Next</button>
+        </div>
+        <div id="errorMsg" style="color:red;"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
